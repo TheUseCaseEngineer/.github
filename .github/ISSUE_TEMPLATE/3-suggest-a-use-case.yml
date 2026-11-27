@@ -1,0 +1,31 @@
+name: Suggest a use case
+description: A real problem you would like to see explained and built end to end.
+title: "[Use case idea] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. The best ideas start from a real problem, not from a tool.
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: Who has it, and what do they need? A few plain sentences are enough.
+    validations:
+      required: true
+  - type: textarea
+    id: constraints
+    attributes:
+      label: What makes it hard
+      description: Speed, volume, cost, data quality, rules to respect. Whatever you know.
+  - type: input
+    id: stack
+    attributes:
+      label: A cloud or tools you have in mind
+      description: Optional. The problem comes first, the tools follow.
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it would be worth a video
+      description: Optional. What would you like to understand at the end?

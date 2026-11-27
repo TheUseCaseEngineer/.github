@@ -1,0 +1,35 @@
+name: Question about a use case
+description: A step is not clear, or you wonder why something is done this way.
+title: "[Question] "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for asking. If something is not clear to you, it is probably not clear to someone else either.
+  - type: input
+    id: where
+    attributes:
+      label: Where are you stuck?
+      description: A moment in the video, a section of the README or a command.
+      placeholder: "Video at 7:02, or: make deploy"
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: What you already tried or understood
+      description: Optional. It helps to answer at the right level.
+  - type: checkboxes
+    id: no-secrets
+    attributes:
+      label: Before you post
+      options:
+        - label: I removed account IDs, keys, passwords and e-mail addresses from what I pasted.
+          required: true

@@ -1,0 +1,50 @@
+name: Something does not work
+description: A command fails, or the result is not what the README or the video shows.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: steps
+    attributes:
+      label: What you ran
+      description: The commands, in order, starting from a fresh copy of the repository if you can.
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead
+      description: Paste the error message. Remove account IDs, keys, passwords and e-mail addresses first.
+      render: shell
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Your setup
+      description: Operating system and the versions of the main tools.
+      placeholder: "Ubuntu 24.04, Terraform 1.9, Python 3.12"
+  - type: dropdown
+    id: version
+    attributes:
+      label: Which version of the code?
+      options:
+        - The main branch
+        - The tag of the video
+        - I am not sure
+    validations:
+      required: true
+  - type: checkboxes
+    id: no-secrets
+    attributes:
+      label: Before you post
+      options:
+        - label: I removed account IDs, keys, passwords and e-mail addresses from what I pasted.
+          required: true
