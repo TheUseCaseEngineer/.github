@@ -12,7 +12,7 @@ Each video starts from a concrete problem, explains why each piece of the soluti
 
 | # | Use case | Built with | Video | Code |
 | --- | --- | --- | --- | --- |
-| 01 | Real-time fraud detection | AWS: SageMaker, Lambda, Kinesis, Glue (Spark), PostgreSQL, Terraform | Coming soon | [aws-realtime-fraud-detection](https://github.com/TheUseCaseEngineer/aws-realtime-fraud-detection) |
+| 01 | Real-time fraud detection | AWS: SageMaker, Lambda, Kinesis, Glue (Spark), PostgreSQL, Terraform | [Watch](https://www.youtube.com/watch?v=ox2etbr8wEU) | [aws-realtime-fraud-detection](https://github.com/TheUseCaseEngineer/aws-realtime-fraud-detection) |
 
 ## How the repositories are organized
 
